@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="[https://bornosoftnr.com/logo.png](https://bornosoft.bd/images/logo.jpeg)" alt="Bornosoft" width="80" />
+<img src="https://bornosoft.bd/images/logo.jpeg" alt="Bornosoft" width="80" />
 
 # 👋 Mohammad Ali Nayeem
 
-**Software Engineering Student | Backend Engineer | DevOps Enthusiast | AI Engineer | Founder of Bornosoft**
+**Software Engineering Student | Backend Engineer | DevOps Enthusiast | AI Engineer**
 
 <br/>
 
@@ -12,16 +12,17 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00E6FE&center=true&vCenter=true&width=700&lines=Building+the+future+from+Bangladesh;Backend+%7C+Cloud+%7C+AI+%7C+DevOps;Founder+%40+Bornosoft;Architecting+Scalable+Distributed+Systems;AI+Infrastructure+Engineer+in+the+making" alt="Typing Animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00E6FE&center=true&vCenter=true&width=700&lines=Building+the+future+from+Bangladesh;Backend+%7C+Cloud+%7C+AI+%7C+DevOps;Architecting+Scalable+Distributed+Systems;AI+Infrastructure+Engineer+in+the+making" alt="Typing Animation" />
 
 <br/>
 
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fkazinayeem&label=VISITORS&labelColor=%23000&countColor=%2300E6FE&style=flat)](https://github.com/kazinayeem)
 [![GitHub followers](https://img.shields.io/github/followers/kazinayeem?style=flat&label=FOLLOW&logo=github&color=00E6FE)](https://github.com/kazinayeem)
+[![Website](https://img.shields.io/badge/Website-nayeem.bornosoft.bd-000000?style=flat&logo=googlechrome&logoColor=white)](https://nayeem.bornosoft.bd/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kazinayeem)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/kazinayeem)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mail@bnaya.com)
-[![Bornosoft](https://img.shields.io/badge/Bornosoft-Visit-8B5CF6?style=flat&logo=opsgenie&logoColor=white)](https://bornosoftnr.com)
+[![Bornosoft](https://img.shields.io/badge/Bornosoft-Visit-8B5CF6?style=flat&logo=opsgenie&logoColor=white)](https://bornosoft.bd)
 
 <br/>
 
@@ -33,13 +34,13 @@
 
 ## 📖 About Me
 
-<img align="right" src="https://bornosoftnr.com/logo.png" alt="Bornosoft" width="140" />
+<img align="right" src="https://bornosoft.bd/images/logo.jpeg" alt="Bornosoft" width="140" />
 
 I'm a **Software Engineering student** with an obsession for **backend architecture**, **cloud infrastructure**, and **artificial intelligence**. Currently based in **Bangladesh**, I spend my days designing scalable distributed systems, architecting cloud-native infrastructure on AWS, and building AI-powered SaaS platforms.
 
 I believe the best software is built at the intersection of **robust engineering** and **intelligent automation**. Every line of code I write is driven by a singular mission — to build enterprise-grade solutions that compete on a global stage, right from Dhaka.
 
-As the **Founder of Bornosoft**, I'm building more than just software. I'm building a company that will prove that world-class technology products can — and will — emerge from Bangladesh. My vision spans **SaaS platforms**, **AI agents**, **cloud infrastructure**, and **enterprise automation**.
+At **[Bornosoft](https://bornosoft.bd)**, we're building more than just software — we're proving that world-class technology products can — and will — emerge from Bangladesh. My vision spans **SaaS platforms**, **AI agents**, **cloud infrastructure**, and **enterprise automation**.
 
 **My current engineering work involves:**
 - Architecting **microservices** with **NestJS** and **Node.js**
@@ -54,12 +55,13 @@ I'm also deeply committed to research. My interests span **LLMs**, **distributed
 {
   "name": "Mohammad Ali Nayeem",
   "location": "Bangladesh",
+  "website": "https://nayeem.bornosoft.bd",
+  "company": "https://bornosoft.bd",
   "roles": [
     "Software Engineering Student",
     "Backend Engineer",
     "DevOps Enthusiast",
-    "AI Engineer",
-    "Founder @ Bornosoft"
+    "AI Engineer"
   ],
   "mission": "Build world-class software from Bangladesh",
   "philosophy": "Scalability is not a feature — it's a mindset"
@@ -265,7 +267,9 @@ I'm also deeply committed to research. My interests span **LLMs**, **distributed
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E1A35,100:00E6FE&height=4" width="100%"/>
   <br/><br/>
-  <img src="https://bornosoftnr.com/logo.png" alt="Bornosoft" width="100" />
+  <a href="https://bornosoft.bd">
+    <img src="https://bornosoft.bd/images/logo.jpeg" alt="Bornosoft" width="100" />
+  </a>
   <h2>Bornosoft</h2>
   <p><i>Building World-Class Software from Bangladesh</i></p>
   <br/>
@@ -288,7 +292,7 @@ I'm also deeply committed to research. My interests span **LLMs**, **distributed
   <p><b>Vision:</b> Build world-class software products from Bangladesh that compete globally.</p>
   <p><b>Mission:</b> Empower businesses with intelligent, scalable, and cloud-native software solutions.</p>
   <br/>
-  <a href="https://bornosoftnr.com">
+  <a href="https://bornosoft.bd">
     <img src="https://img.shields.io/badge/Visit_Bornosoft-8B5CF6?style=for-the-badge&logo=opsgenie&logoColor=white" />
   </a>
 </div>
@@ -387,7 +391,7 @@ I'm also deeply committed to research. My interests span **LLMs**, **distributed
 
 ## 🎯 Fun Facts
 
-- 🔭 I'm currently working on **Bornosoft** and building AI-powered SaaS platforms.
+- 🔭 I'm currently working on **[Bornosoft](https://bornosoft.bd)** and building AI-powered SaaS platforms.
 - 🌱 I'm currently mastering **System Design, AWS, Kubernetes, and AI Agents.**
 - 👯 I'm looking to collaborate on **open-source Backend, DevOps & AI projects.**
 - 🤔 I'm looking for help with **research opportunities & MSc/PhD guidance.**
@@ -400,12 +404,12 @@ I'm also deeply committed to research. My interests span **LLMs**, **distributed
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-bnaya.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://bnaya.com)
+[![Website](https://img.shields.io/badge/Website-nayeem.bornosoft.bd-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nayeem.bornosoft.bd/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kazinayeem)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/kazinayeem)
 [![Email](https://img.shields.io/badge/Email-Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mail@bnaya.com)
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@kazinayeem)
-[![Bornosoft](https://img.shields.io/badge/Bornosoft-Visit-8B5CF6?style=for-the-badge&logo=opsgenie&logoColor=white)](https://bornosoftnr.com)
+[![Bornosoft](https://img.shields.io/badge/Bornosoft-Visit-8B5CF6?style=for-the-badge&logo=opsgenie&logoColor=white)](https://bornosoft.bd)
 
 </div>
 
@@ -414,9 +418,11 @@ I'm also deeply committed to research. My interests span **LLMs**, **distributed
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E6FE,100:0E1A35&height=120&section=footer" width="100%" />
   <br/>
-  <img src="https://bornosoftnr.com/logo.png" alt="Bornosoft" width="40" />
+  <a href="https://bornosoft.bd">
+    <img src="https://bornosoft.bd/images/logo.jpeg" alt="Bornosoft" width="40" />
+  </a>
   <br/>
-  <sub>🚀 From Bangladesh, Building the Future — Mohammad Ali Nayeem &copy; 2026</sub>
+  <sub>🚀 From Bangladesh, Building the Future — <a href="https://nayeem.bornosoft.bd/">Mohammad Ali Nayeem</a> &copy; 2026</sub>
   <br/>
   <sub><i>"Scalability is not a feature — it's a mindset. Build systems that grow without breaking."</i></sub>
 </div>
